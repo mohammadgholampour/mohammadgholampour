@@ -1,11 +1,10 @@
-I'm a software engineer at Dayamooz. I design and build business software, with a focus on payments, access control, approval workflows, and AI integration.
+<img src="images/banner.png" alt="I design and build business software. Payments, access control, approvals, and AI integration.">
 
-Most of my work lives in private company repositories, so there isn't much code to browse here. These are better places to start:
+I'm a software engineer at Dayamooz. Most of my work lives in private company repositories, so these are better places to start.
 
-- [Portfolio](https://mohammadgholampour.github.io/): projects and experience
-- [Letting AI query company data without breaking permissions](https://mohammadgholampour.github.io/writing/permission-aware-ai/): an article about a problem I worked on this year
-- [LinkedIn](https://www.linkedin.com/in/mohammadgholampour/)
+<p>
+  <a href="https://mohammadgholampour.github.io/"><img src="images/portfolio.png" width="49%" alt="Portfolio: projects and experience"></a>
+  <a href="https://mohammadgholampour.github.io/writing/permission-aware-ai/"><img src="images/article.png" width="49%" alt="Article: letting AI query company data without breaking permissions"></a>
+</p>
 
-I work mainly with Python, FastAPI, PostgreSQL, React, and TypeScript.
-
-<a href="https://mohammadgholampour.github.io/writing/permission-aware-ai/"><img src="https://mohammadgholampour.github.io/writing/permission-aware-ai/cover.png" width="480" alt="Two people ask how much customers owe. The finance director sees 158,000 and the Project B manager sees 36,500."></a>
+You can also read my [resume](https://mohammadgholampour.github.io/Mohammad_Gholampour_Resume_EN.pdf) or find me on [LinkedIn](https://www.linkedin.com/in/mohammadgholampour/).
